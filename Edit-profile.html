@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Edit-profile.css">
+</head>
+<body>
+    <div class="container bg-white m-auto d-flex w h-100">
+        <div class="sidebar1 relative bg-orange-light w-8">
+            <ul class="list-style-none text-c ">
+                <li><img class="border-radius-circle w-60" src="./img2/logo@0 1.png" alt=""></li>
+                <li><a href="#"><i class="fa-regular fa-house" style="color: #ff7008;"></i></a></li>
+                <li><a href="#"><i class="fa-regular fa-bell" style="color: #ff7008;"></i></a></li>
+                <li><a href="#"><i class="fa-regular fa-calendar" style="color: #ff7008;"></i></a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-line" style="color: #ff7008;"></i></a></li>
+                <li><a href="#"><i class="fa-regular fa-user" style="color: #ff7008;"></i></a></li>
+            </ul>
+            <div class="icon-setting  absolute border-radius-circle bg-orange w-2r ">
+                <a href="#">
+                    <i class="fa-solid fa-gear fa-xl" style="color: #fff;"></i>
+                </a>
+            </div>
+        </div>
+        <div class=" p-2 w-20 border-right">
+            <div class="h-10 p-5 align-item">
+                <a class="active" href="#">
+                    <i class="fa-solid fa-angle-left" style="color: #1c1c1c;"></i> Settings
+                </a>
+            </div>
+            <ul class="sidebar2 list-style-none my-2">   
+                <li><a class="active" href="#"><i class="fa-solid fa-pencil" style="color: #1C1C1C;"></i> Edit Profile</a></li>
+                <li><a href="#"><i class="fa-regular fa-bell" style="color: #858585;"></i>Notification</a></li>
+                <li><a href="#"><i class="fa-solid fa-lock" style="color: #858585;"></i>Security</a></li>
+                <li><a href="#"><i class="fa-solid fa-gear" style="color: #858585;"></i>Appearance</a></li>
+                <li><a href="#"><i class="fa-regular fa-circle-question" style="color: #858585;"></i>Help</a></li>
+            </ul>
+        </div>
+        <section class="p-2 mx-4 w-60 ">
+            <div class=" d-flex justify-between mb-2">
+               <h2 class="my-4">Edit profile</h2>
+               <img class="w-15 p-2" src="./img2/unsplash_C8Ta0gwPbQg (1).png" alt="">
+            </div>
+            <form  method="get" action="./profile.html">
+                <div class="d-flex justify-between mb-2">
+                    <div class="w-43">
+                        <label for="Name">First Name</label>
+                        <input type="text" placeholder="Mehrab" name="Name" class="p-5 w-100 border-radius-4 border-gray">
+                    </div>
+                    <div class="w-43">
+                        <label for="Name">Last Name</label>
+                        <input type="text" name="Name" placeholder="Bozorgi" class="p-5 w-100 border-radius-4 border-gray">
+                    </div>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <div class="relative">
+                        <input type="email" name="email" id="email" class="p-2 border-radius-4 w-100 mb-2 border-gray " placeholder="Mehrabbozorgi.business@gmail.com" required>
+                        <input type="checkbox" class="w-10 absolute check bg-green" checked>
+                    </div>
+                </div>
+                <div>
+                    <label for="Address">Address</label>
+                    <input type="text" name="Address" class="p-2 border-radius-4 w-100 mb-2 border-gray" placeholder="33062 Zboncak isle">
+                </div>
+                <div>
+                    <label for="">Contact Number</label>
+                    <input type="tel" class="p-2 border-radius-4 w-100 mb-2 border-gray" placeholder="58077.79">
+                </div>
+                <div class="d-flex justify-between mb-2">
+                    <div class="w-43">
+                        <label for="City">City</label>
+                        <select name="City" class=" p-5 w-100 border-radius-4 border-gray">
+                            <option disabled>Select</option>
+                            <option value="Mehrab" selected>Mehrab</option>
+                        </select>
+                    </div>
+                    <div class="w-43">
+                        <label for="state">State</label>
+                        <select name="state" class=" p-5 w-100 border-radius-4 border-gray">
+                            <option disabled>Select</option>
+                            <option value="Bozorgi" selected>Bozorgi</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <div class="relative">
+                        <input type="password" class="p-2 border-radius-4 w-100 mb-2 border-gray " placeholder="sbdfbnd65sfdvb s" >
+                        <input type="checkbox" class="w-10 absolute check bg-green"  checked>
+                    </div>
+                </div>
+                <div>
+                    <button type="reset" class="btn1 border-radius-4 bg-white color-orange border-orange my-2">Cancel</button>
+                    <button type="submit" class="btn2 border-radius-4 bg-orange color-white border-none mx-3 my-2">Save</button>
+                </div>
+            </form>
+        </section>
+        <div class="p-1 w-15">
+            <img class="bg-lightgray border-radius-circle p-5 mx-4 w-20" src="./img2/Vector (1).png" alt="">
+            <img class="p-3 w-25 ml-11" src="./img2/unsplash_C8Ta0gwPbQg.png" alt="">
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+}
+body{background-color: lightgray;
+font-family:"Roboto", sans-serif;
+font-weight: bold;
+line-height: 1.5rem;}
+.d-flex{display: flex;}
+.relative{position: relative;}
+.absolute{position: absolute;}
+.icon-setting{bottom: 3%;left: 16%;padding: 17% 11%;}
+.check{right: 2%; top: 30%;}
+.w-2r{width: 3rem;aspect-ratio: 1/1;}
+.w-100{width: 100%;}
+.w-8{width: 8%;}
+.w-10{width: 10%;}
+.w-15{width: 15%;}
+.w-20{width: 20%;}
+.w-43{width: 43%;}
+.w-25{width: 25%;}
+.W-40{width: 40%;}
+.w-60{width: 70%;}
+.w-90{width:90%;}
+.w-50{width: 50%;}
+.p-1{padding: 1%;}
+.p-2{padding: 2%;}
+.p-3{padding: 3%;}
+.p-4{padding: 4%;}
+.p-5{padding: 5%;}
+.p-7{padding: 7%;}
+.p-10{padding: 10%;}
+.p-20{padding: 20%;}
+.h-50{height: 50%;}
+.h-7{height: 7%;}
+.h-10{height: 10%;}
+.h-100{height: 100%;}
+.m-auto{margin:10% 15%;}
+.mt-10{margin-top: 10%;}
+.my-4{margin: 4% 0;}
+.my-3{margin: 3% 0;}
+.my-2{margin: 2% 0;}
+.mx-4{margin: 0 4%;}
+.mr-0{margin-right: 0;}
+.mx-3{margin: 0 3%;}
+.ml-11{margin-left: 11%;}
+.border-right{border-right:1px solid #1C1C1C;}
+.mb-2{margin-bottom: 2%;}
+.m-2{margin: 2%;}
+.m-5{margin: 5%;}
+.text-c{text-align: center;}
+.overflow-hidden{overflow: hidden;}
+.border-radius-circle{border-radius: 50%;}
+.border-radius-4{border-radius: 4px;}
+.bg-orange{background-color: #ff7008;}
+.bg-orange-light{background-color: #FFC297;}
+.bg-white{background-color: #fff;}
+.bg-lightgray{background-color: #D9D9D9;}
+.bg-green{accent-color: green;}
+.color-gray{color: #858585;}
+.color-white{color: #fff;}
+.color-orange{color: #ff7008;}
+.justify-between{justify-content: space-between;}
+.justify-evenly{justify-content: space-evenly;}
+.align-content-c{align-content: center;}
+.list-style-none{list-style: none;}
+.sidebar1 li{padding: 28% 0;}
+.sidebar2 li{padding: 15% 0;}
+.sidebar2 li i{margin-right: 10%;}
+a{text-decoration: none; color: #858585;}
+.active{color: #1C1C1C; font-weight: 900; }
+.btn1{padding: 1.2% 4%;}
+.btn2{padding: 1.2% 5%;}
+.border-orange{border:1px solid #ff7008;}
+.border-gray{border:2px solid #858585;}
+.align-item{align-items: flex-end;}
+.border-none{border: none;}
+button:hover{background-color: #FFC297;border: 1.5px solid #ff7008;}
